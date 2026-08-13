@@ -1,0 +1,80 @@
+:root {
+  --terracotta: #C4714A;
+  --terracotta-light: #D4896A;
+  --terracotta-dark: #A85A35;
+  --cream: #F5F0E8;
+  --cream-dark: #E8E0D4;
+  --charcoal: #1C1C1E;
+  --charcoal-light: #2C2C2E;
+  --charcoal-muted: #48484A;
+  --olive: #6B7F3B;
+  --olive-light: #8FA055;
+  --olive-dark: #556629;
+  --amber: #D4A853;
+  --white: #ffffff;
+  --radius: 12px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 3px rgba(28,28,30,.06);
+  --shadow-md: 0 4px 16px rgba(28,28,30,.08);
+  --shadow-lg: 0 8px 32px rgba(28,28,30,.12);
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 48px;
+  --space-7: 64px;
+}
+
+[data-theme="dark"] {
+  --cream: #1C1C1E;
+  --cream-dark: #2C2C2E;
+  --charcoal: #F5F0E8;
+  --charcoal-muted: rgba(245,240,232,.6);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--charcoal);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+button, input, select { font: inherit; }
+ul { list-style: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.container { width: min(1200px, 100% - 2rem); margin-inline: auto; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+
+.text-display { font-family: var(--font-display); letter-spacing: -0.02em; line-height: 1.1; }
+.text-muted { color: var(--charcoal-muted); }
+.text-terracotta { color: var(--terracotta); }
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity .7s var(--ease-out), transform .7s var(--ease-out);
+}
+.fade-up.visible { opacity: 1; transform: translateY(0); }
+
+.grid { display: grid; gap: var(--space-3); }
+.flex { display: flex; }
+.flex-center { display: flex; align-items: center; justify-content: center; }
+.gap-2 { gap: var(--space-2); }
+.gap-3 { gap: var(--space-3); }
+.gap-4 { gap: var(--space-4); }

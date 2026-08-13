@@ -1,0 +1,10 @@
+{
+  "name": "freshflow",
+  "version": "2.0.0",
+  "private": true,
+  "description": "FreshFlow — vanilla HTML/CSS/JavaScript food management app",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  }
+}

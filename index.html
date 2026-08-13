@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreshFlow — Your Kitchen, Predicted</title>
+  <meta name="description" content="Premium food management platform. Track inventory, plan meals, order groceries, and reduce waste." />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/landing.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="landing-nav" id="landing-nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">F</span> FreshFlow
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#preview">Preview</a>
+        <a href="#testimonials">Stories</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="app.html" class="btn btn-ghost btn-sm">Sign In</a>
+        <a href="app.html" class="btn btn-primary btn-sm" data-magnetic>Get Started</a>
+      </div>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Menu">☰</button>
+    </div>
+    <div class="nav-mobile container" id="nav-mobile" style="display:none">
+      <a href="#features">Features</a>
+      <a href="#preview">Preview</a>
+      <a href="app.html" class="btn btn-primary">Get Started</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div id="hero-floats"></div>
+    <div class="container hero-content">
+      <div class="hero-badge fade-up">✨ Your kitchen, predicted</div>
+      <h1 class="fade-up" style="transition-delay:.1s">
+        Know what's fresh.<br /><em>Cook what's on hand.</em>
+      </h1>
+      <p class="fade-up" style="transition-delay:.2s">
+        FreshFlow predicts expiry, auto-generates grocery lists, and suggests
+        recipes from your inventory — so nothing goes to waste.
+      </p>
+      <div class="hero-cta fade-up" style="transition-delay:.3s">
+        <a href="app.html" class="btn btn-primary btn-lg" data-magnetic>Start Free Trial →</a>
+        <a href="#preview" class="btn btn-outline btn-lg">See It In Action</a>
+      </div>
+      <div class="hero-social fade-up" style="transition-delay:.4s">
+        <span>👥 12k+ households</span>
+        <span>⭐ 4.9 average rating</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header fade-up">
+        <p class="section-label">Features</p>
+        <h2>Everything your kitchen needs</h2>
+        <p class="text-muted">From inventory tracking to waste analytics — one beautiful platform that makes food management feel effortless.</p>
+      </div>
+      <div class="features-grid" id="features-grid"></div>
+    </div>
+  </section>
+
+  <!-- Dashboard Preview -->
+  <section class="section preview-section" id="preview">
+    <div class="container">
+      <div class="section-header fade-up">
+        <p class="section-label" style="color:var(--terracotta-light)">Live Preview</p>
+        <h2 style="color:#F5F0E8">Your kitchen dashboard, alive</h2>
+        <p style="color:rgba(245,240,232,.6)">Watch freshness meters pulse, expiry rings count down, and smart suggestions update in real time.</p>
+      </div>
+      <div class="preview-mock fade-up">
+        <div class="preview-chrome">
+          <div class="preview-dot" style="background:#C4714A"></div>
+          <div class="preview-dot" style="background:#D4A853"></div>
+          <div class="preview-dot" style="background:#6B7F3B"></div>
+          <div style="flex:1;text-align:center;font-size:.75rem;color:rgba(245,240,232,.4)">app.freshflow.io/dashboard</div>
+        </div>
+        <div class="preview-body">
+          <div>
+            <div class="preview-stats">
+              <div class="preview-stat"><p style="font-size:.75rem;opacity:.5">Items Tracked</p><p class="preview-stat-value" data-count="12">0</p></div>
+              <div class="preview-stat"><p style="font-size:.75rem;opacity:.5">Expiring Soon</p><p class="preview-stat-value" data-count="4">0</p></div>
+              <div class="preview-stat"><p style="font-size:.75rem;opacity:.5">Waste Saved</p><p class="preview-stat-value" data-count="12.4" data-suffix=" lbs" data-decimals="1">0</p></div>
+              <div class="preview-stat"><p style="font-size:.75rem;opacity:.5">Freshness Score</p><p class="preview-stat-value" data-count="78" data-suffix="%">0</p></div>
+            </div>
+            <div style="margin-top:24px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.05);border-radius:12px;padding:24px">
+              <h3 style="font-family:var(--font-display);margin-bottom:16px">Expiry Alerts</h3>
+              <div id="preview-expiry"></div>
+            </div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:16px">
+            <div style="background:rgba(255,255,255,.05);border-radius:12px;padding:24px;text-align:center">
+              <div id="preview-ring" style="margin:0 auto 16px"></div>
+              <p style="font-family:var(--font-display)">Kitchen Freshness</p>
+              <p style="font-size:.875rem;opacity:.5">Looking good!</p>
+            </div>
+            <div style="background:linear-gradient(135deg,rgba(196,113,74,.2),rgba(107,127,59,.2));border-radius:12px;padding:24px;border:1px solid rgba(255,255,255,.1)">
+              <p style="font-size:.75rem;opacity:.6;text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px">Cook Tonight</p>
+              <h3 style="font-family:var(--font-display);font-size:1.25rem;margin-bottom:8px">Pan-Seared Salmon</h3>
+              <p style="font-size:.875rem;opacity:.6;margin-bottom:12px">Uses salmon & spinach from your fridge</p>
+              <span style="padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.1);font-size:.75rem;margin-right:8px">25 min</span>
+              <span style="padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.1);font-size:.75rem">420 cal</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section" id="testimonials">
+    <div class="marquee-wrap">
+      <div class="marquee" id="marquee"></div>
+    </div>
+    <div class="container">
+      <div class="section-header fade-up">
+        <h2>Loved by thousands</h2>
+        <p class="text-muted">Real stories from people who transformed their kitchens with FreshFlow.</p>
+      </div>
+      <div class="testimonials-grid" id="testimonials-grid"></div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="section" id="pricing" style="background:var(--cream-dark)">
+    <div class="container">
+      <div class="section-header fade-up">
+        <p class="section-label">Pricing</p>
+        <h2>Simple, transparent pricing</h2>
+        <p class="text-muted">Start free. Upgrade when your kitchen demands it.</p>
+      </div>
+      <div class="pricing-grid" id="pricing-grid"></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="fade-up">Ready to predict your kitchen?</h2>
+      <p class="fade-up">Join 12,000+ households saving money, reducing waste, and cooking smarter every day.</p>
+      <a href="app.html" class="btn btn-lg fade-up" style="background:#fff;color:var(--terracotta)" data-magnetic>Get Started Free →</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo" style="color:var(--cream);margin-bottom:16px">
+          <span class="logo-mark">F</span> FreshFlow
+        </a>
+        <p style="color:rgba(245,240,232,.6);max-width:320px;margin-bottom:24px;font-size:.875rem">Your kitchen, predicted. Manage food inventory, plan meals, and reduce waste with AI-powered insights.</p>
+        <form id="newsletter-form" class="flex gap-2">
+          <input class="input" type="email" placeholder="Email address" required style="background:var(--charcoal-light);border-color:rgba(255,255,255,.1);color:var(--cream);height:44px" />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+      <div class="footer-links">
+        <div><h4>Product</h4><a href="#">Features</a><a href="#">Pricing</a><a href="#">Integrations</a></div>
+        <div><h4>Company</h4><a href="#">About</a><a href="#">Blog</a><a href="#">Careers</a></div>
+        <div><h4>Resources</h4><a href="#">Help Center</a><a href="#">Community</a><a href="#">API Docs</a></div>
+        <div><h4>Legal</h4><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a></div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 FreshFlow. All rights reserved.</p>
+      <div class="flex gap-4"><a href="#">Twitter</a><a href="#">Instagram</a><a href="#">GitHub</a></div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/landing.js"></script>
+  <script>
+    document.getElementById("menu-toggle")?.addEventListener("click", () => {
+      const m = document.getElementById("nav-mobile");
+      m.style.display = m.style.display === "none" ? "flex" : "none";
+    });
+  </script>
+</body>
+</html>
